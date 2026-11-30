@@ -26,7 +26,7 @@ export const copy = {
         { href: "/news", label: "Notícias" },
         { href: "#como-funciona", label: "Como funciona" },
         { href: "#servicos", label: "Serviços" },
-        { href: "/catalogo", label: "Catálogo" },
+        { href: "/catalogo", label: "Produtos já importados" },
         { href: "#diferenciais", label: "Diferenciais" },
         { href: "#casos", label: "Casos" },
       ],
@@ -39,10 +39,10 @@ export const copy = {
         "Soluções estruturadas para empresas que desejam importar, exportar e operar no mercado global com segurança, estratégia e escala.",
     },
     hero: {
-      title: "Trading, Sourcing & Comércio Internacional",
+      title: "ATC COMEX",
       description:
         "Soluções estruturadas para empresas que desejam importar, exportar e operar no mercado global com segurança, estratégia e escala.",
-      primaryCtaLabel: "Catálogos",
+      primaryCtaLabel: "Produtos já importados",
       primaryCtaMessage: "Olá, quero falar com o time da ATC.",
       secondaryCtaLabel: "Notícias",
       stats: [
@@ -72,6 +72,14 @@ export const copy = {
           title: "Gestão Logística, Desembaraço & Entrega Final",
           desc: "Coordenamos documentação, frete internacional, desembaraço aduaneiro e acompanhamento operacional até a entrega final da carga.",
         },
+        {
+          title: "Crédito Comercial para Importadores",
+          desc: "Auxiliamos na busca de alternativas de crédito e de condições de pagamento internacional adequadas a cada operação.",
+        },
+        {
+          title: "Suporte Jurídico & Resolução de Problemas na China",
+          desc: "Apoiamos em questões contratuais, conflitos comerciais e problemas com fornecedores diretamente na China.",
+        },
       ],
       highlightTitle: "Governança, controle e execução em cada decisão",
       highlight:
@@ -98,11 +106,11 @@ export const copy = {
         "Atuamos de forma consultiva, comercial e operacional para empresas que precisam importar, exportar ou estruturar operações globais com mais segurança, margem e previsibilidade.",
       items: [
         {
-          title: "Importação Eficaz End-to-End",
+          title: "Importação End-to-End",
           desc: "Estruturamos toda a operação internacional, desde o planejamento até a entrega final da carga.",
         },
         {
-          title: "Sourcing Internacional & Desenvolvimento na China",
+          title: "Sourcing Internacional & Desenvolvimento",
           desc: "Localizamos fabricantes homologados e desenvolvemos fornecedores alinhados ao perfil técnico, comercial e estratégico da operação.",
         },
         {
@@ -110,8 +118,16 @@ export const copy = {
           desc: "Conectamos empresas, compradores, fornecedores e parceiros estratégicos em operações internacionais estruturadas.",
         },
         {
-          title: "Exportação & Commodities",
-          desc: "Estruturamos operações internacionais para commodities e produtos brasileiros com foco em escala, previsibilidade e conexão global.",
+          title: "Exportação",
+          desc: "Estruturamos operações de exportação de produtos brasileiros, incluindo commodities, com foco em escala, previsibilidade e conexão global.",
+        },
+        {
+          title: "Crédito Comercial para Importadores",
+          desc: "Auxiliamos na busca de alternativas de crédito e de condições de pagamento internacional para viabilizar e escalar as importações.",
+        },
+        {
+          title: "Suporte Jurídico & Comercial na China",
+          desc: "Atuamos localmente em questões contratuais, conflitos comerciais e problemas com fornecedores para proteger a operação.",
         },
       ],
     },
@@ -138,14 +154,14 @@ export const copy = {
     },
     differentials: {
       eyebrow: "Diferenciais",
-      title: "Estrutura global + inteligência operacional",
+      title: "Presença real na China + inteligência operacional",
       description:
-        "A operação combina presença internacional, execução local e governança comercial para reduzir risco em negociações globais.",
+        "Estrutura local na China, relacionamento direto com fabricantes e capacidade de atuação internacional para reduzir risco em negociações globais.",
       imageAlt: "Navio cargueiro com containers",
       items: [
         {
-          title: "Presença internacional real",
-          desc: "Equipe e operações entre China, Brasil e hubs estratégicos internacionais.",
+          title: "Presença real na China",
+          desc: "Estrutura local na China, relacionamento direto com fabricantes e atuação entre China, Brasil e hubs estratégicos internacionais.",
         },
         {
           title: "Acesso direto à origem",
@@ -186,6 +202,9 @@ export const copy = {
       title:
         "A ATC opera para empresas e projetos que tratam comércio internacional como estratégia",
       profileLabel: "Perfil",
+      ctaDescription:
+        "Identificou seu perfil? Conte sobre sua operação no formulário comercial e nosso time retorna com o próximo passo.",
+      ctaLabel: "Falar com o time comercial",
       items: [
         {
           title: "Indústrias",
@@ -844,7 +863,7 @@ export const copy = {
         { href: "/news", label: "News" },
         { href: "#como-funciona", label: "How it works" },
         { href: "#servicos", label: "Services" },
-        { href: "/catalogo", label: "Catalog" },
+        { href: "/catalogo", label: "Previously imported products" },
         { href: "#diferenciais", label: "Differentials" },
         { href: "#casos", label: "Cases" },
       ],
@@ -857,10 +876,10 @@ export const copy = {
         "Structured solutions for companies looking to import, export and operate in the global market with confidence, strategy and scale.",
     },
     hero: {
-      title: "International import, export and sourcing solutions",
+      title: "ATC COMEX",
       description:
-        "We connect your company directly with the world's best factories, combining security, strategy and local presence in China.",
-      primaryCtaLabel: "Catalogs",
+        "Structured solutions for companies looking to import, export and operate in the global market with confidence, strategy and scale.",
+      primaryCtaLabel: "Previously imported products",
       primaryCtaMessage: "Hello, I would like to talk to the ATC team.",
       secondaryCtaLabel: "News",
       stats: [
@@ -890,6 +909,14 @@ export const copy = {
           title: "Logistics Management, Customs Clearance & Final Delivery",
           desc: "We coordinate documentation, international freight, customs clearance, and operational follow-up through to final cargo delivery.",
         },
+        {
+          title: "Trade Credit for Importers",
+          desc: "We help find credit alternatives and international payment terms suited to each operation.",
+        },
+        {
+          title: "Legal Support & Problem Solving in China",
+          desc: "We support contractual matters, commercial disputes and supplier issues directly in China.",
+        },
       ],
       highlightTitle: "Governance, control, and execution in every decision",
       highlight:
@@ -916,11 +943,11 @@ export const copy = {
         "We provide consulting, commercial, and operational support for companies that need to import, export, or structure global operations with greater security, margin, and predictability.",
       items: [
         {
-          title: "Effective End-to-End Importing",
+          title: "End-to-End Importing",
           desc: "We structure the entire international operation, from planning through to final cargo delivery.",
         },
         {
-          title: "International Sourcing & Development in China",
+          title: "International Sourcing & Development",
           desc: "We locate approved manufacturers and develop suppliers aligned with the technical, commercial, and strategic profile of the operation.",
         },
         {
@@ -928,8 +955,16 @@ export const copy = {
           desc: "We connect companies, buyers, suppliers, and strategic partners in structured international operations.",
         },
         {
-          title: "Exports & Commodities",
-          desc: "We structure international operations for commodities and Brazilian products with a focus on scale, predictability, and global connection.",
+          title: "Exports",
+          desc: "We structure export operations for Brazilian products, including commodities, with a focus on scale, predictability, and global connection.",
+        },
+        {
+          title: "Trade Credit for Importers",
+          desc: "We help find credit alternatives and international payment terms to enable and scale imports.",
+        },
+        {
+          title: "Legal & Commercial Support in China",
+          desc: "We act locally on contractual matters, commercial disputes and supplier issues to protect the operation.",
         },
       ],
     },
@@ -956,14 +991,14 @@ export const copy = {
     },
     differentials: {
       eyebrow: "Differentials",
-      title: "Global structure + operational intelligence",
+      title: "Real presence in China + operational intelligence",
       description:
-        "Our operation combines international presence, local execution and commercial governance to reduce risk in global negotiations.",
+        "A local structure in China, direct relationships with manufacturers and international reach to reduce risk in global negotiations.",
       imageAlt: "Container ship at port",
       items: [
         {
-          title: "Real international presence",
-          desc: "Teams and operations across China, Brazil and strategic international hubs.",
+          title: "Real presence in China",
+          desc: "Local structure in China, direct relationships with manufacturers and operations across China, Brazil and strategic international hubs.",
         },
         {
           title: "Direct access to origin",
@@ -1004,6 +1039,9 @@ export const copy = {
       title:
         "ATC operates for companies and projects that treat international trade as strategy",
       profileLabel: "Profile",
+      ctaDescription:
+        "Found your profile? Tell us about your operation in our business form and our team will get back to you with the next step.",
+      ctaLabel: "Talk to our sales team",
       items: [
         {
           title: "Industries",
@@ -1661,7 +1699,7 @@ export const copy = {
         { href: "/news", label: "新闻" },
         { href: "#como-funciona", label: "运作方式" },
         { href: "#servicos", label: "服务" },
-        { href: "/catalogo", label: "目录" },
+        { href: "/catalogo", label: "已进口产品" },
         { href: "#diferenciais", label: "优势" },
         { href: "#casos", label: "案例" },
       ],
@@ -1674,10 +1712,10 @@ export const copy = {
         "为希望开展进出口业务并拓展全球市场的企业提供系统化解决方案，助力企业安全运营、战略布局与规模化发展。",
     },
     hero: {
-      title: "国际进口、出口与采购解决方案",
+      title: "ATC COMEX",
       description:
-        "我们将您的企业直接连接到全球优质工厂，以安全、策略和中国本地执行能力推动业务发展。",
-      primaryCtaLabel: "产品目录",
+        "为希望开展进出口业务并拓展全球市场的企业提供系统化解决方案，助力企业安全运营、战略布局与规模化发展。",
+      primaryCtaLabel: "已进口产品",
       primaryCtaMessage: "您好，我想与 ATC 团队沟通。",
       secondaryCtaLabel: "新闻",
       stats: [
@@ -1707,6 +1745,14 @@ export const copy = {
           title: "物流管理、清关与最终交付",
           desc: "我们协调文件、国际运输、海关清关，并持续跟进运营直至货物最终交付。",
         },
+        {
+          title: "进口商贸易融资",
+          desc: "我们协助寻找融资方案以及适合每项业务的国际付款条件。",
+        },
+        {
+          title: "中国法律支持与问题解决",
+          desc: "我们在中国当地协助处理合同事务、商业纠纷以及供应商问题。",
+        },
       ],
       highlightTitle: "每一次决策中的治理、控制与执行",
       highlight:
@@ -1733,11 +1779,11 @@ export const copy = {
         "我们为需要进口、出口或搭建全球业务的企业提供咨询、商务和运营支持，帮助其实现更高安全性、利润空间和可预测性。",
       items: [
         {
-          title: "高效端到端进口",
+          title: "端到端进口",
           desc: "我们搭建完整的国际业务流程，从规划一直到货物最终交付。",
         },
         {
-          title: "国际寻源与中国供应商开发",
+          title: "国际寻源与供应商开发",
           desc: "我们寻找经认证的制造商，并开发符合业务技术、商业和战略需求的供应商。",
         },
         {
@@ -1745,8 +1791,16 @@ export const copy = {
           desc: "我们在结构化国际业务中连接企业、买家、供应商和战略合作伙伴。",
         },
         {
-          title: "出口与大宗商品",
-          desc: "我们为大宗商品和巴西产品搭建国际业务，聚焦规模、可预测性和全球连接。",
+          title: "出口",
+          desc: "我们为巴西产品（包括大宗商品）搭建出口业务，聚焦规模、可预测性和全球连接。",
+        },
+        {
+          title: "进口商贸易融资",
+          desc: "我们协助寻找融资方案和国际付款条件，帮助进口业务落地并扩大规模。",
+        },
+        {
+          title: "中国法律与商务支持",
+          desc: "我们在当地处理合同事务、商业纠纷和供应商问题，保障业务安全。",
         },
       ],
     },
@@ -1770,14 +1824,14 @@ export const copy = {
     },
     differentials: {
       eyebrow: "优势",
-      title: "全球布局 + 运营智能",
+      title: "在华真实布局 + 运营智能",
       description:
-        "我们的业务将国际布局、本地执行与商业治理结合起来，以降低全球谈判风险。",
+        "依托中国本地团队、与制造商的直接合作关系以及国际业务能力，降低全球谈判风险。",
       imageAlt: "港口中的集装箱货轮",
       items: [
         {
-          title: "真实的国际布局",
-          desc: "团队和业务覆盖中国、巴西及多个战略枢纽。",
+          title: "在华真实布局",
+          desc: "中国本地团队，与制造商直接合作，业务覆盖中国、巴西及多个国际战略枢纽。",
         },
         {
           title: "直接触达源头",
@@ -1803,7 +1857,7 @@ export const copy = {
           desc: "以技术标准、供应商验证和运营风险控制为基础协调国际工业需求。",
         },
         {
-          title: "蛋白产品出口",
+          title: "大宗商品出口",
           desc: "为巴西产品设计国际出口方案，协调商务、单证与端到端物流执行。",
         },
         {
@@ -1816,14 +1870,16 @@ export const copy = {
       eyebrow: "适用对象",
       title: "ATC 服务于将国际贸易视为战略的企业和项目",
       profileLabel: "类型",
+      ctaDescription: "找到符合您的类型了吗？请在商务表单中介绍您的业务，我们的团队将与您联系并告知下一步。",
+      ctaLabel: "联系商务团队",
       items: [
         {
           title: "工业企业",
           desc: "适合需要可靠国际供应、技术标准化和运营规模的企业。",
         },
         {
-          title: "大宗商品出口",
-          desc: "为巴西产品搭建国际业务运营架构，涵盖商务对接、文件准备以及端到端物流执行。",
+          title: "分销商",
+          desc: "适合追求利润空间、供应可预测性并希望直接触达源头的业务。",
         },
         {
           title: "进口商",

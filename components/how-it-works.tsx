@@ -5,6 +5,8 @@ const stepImages = [
   "/how-it-works/estrategico-1.webp",
   "/how-it-works/validacao-1.webp",
   "/how-it-works/entrega-1.webp",
+  "/audience-section/importers.webp",
+  "/services-section/shanghai-port.webp",
 ];
 
 type HowItWorksProps = {
@@ -34,17 +36,28 @@ export function HowItWorks({ content }: HowItWorksProps) {
           </p>
         </div>
 
-        <ol className="mt-10 sm:mt-14 grid gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <ol className="mt-10 sm:mt-14 grid gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-6">
           {content.steps.map((step, i) => {
             return (
               <li
                 key={step.title}
-                className="motion-card motion-reveal-soft group relative overflow-hidden rounded-xl border border-primary/10 bg-background shadow-sm shadow-primary/5 hover:border-accent/40"
+                className={[
+                  "motion-card motion-reveal-soft group relative overflow-hidden rounded-xl border border-primary/10 bg-background shadow-sm shadow-primary/5 hover:border-accent/40",
+                  i < 3 ? "xl:col-span-2" : "xl:col-span-3",
+                  i === content.steps.length - 1 && i % 2 === 0
+                    ? "md:col-span-2 xl:col-span-3"
+                    : "",
+                ].join(" ")}
                 style={{ animationDelay: `${120 + i * 90}ms` }}
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-primary/8">
+                <div
+                  className={[
+                    "relative overflow-hidden bg-primary/8",
+                    i < 3 ? "aspect-[4/3]" : "aspect-[4/3] md:aspect-[16/9]",
+                  ].join(" ")}
+                >
                   <Image
-                    src={stepImages[i]}
+                    src={stepImages[i] ?? stepImages[0]}
                     alt=""
                     loading="eager"
                     fill

@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { copy, type Language } from "@/lib/i18n";
 
 const audienceImages = [
@@ -57,6 +59,18 @@ export function AudienceSection({ content }: AudienceSectionProps) {
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="motion-reveal mt-10 flex flex-col items-start gap-4 rounded-2xl border border-primary/10 bg-background/90 p-6 shadow-sm shadow-primary/5 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+          <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+            {content.ctaDescription}
+          </p>
+          <Button asChild size="lg" className="h-12 shrink-0 rounded-full px-6">
+            <a href="#formulario" className="inline-flex items-center gap-2">
+              {content.ctaLabel}
+              <ArrowRight className="size-4" aria-hidden />
+            </a>
+          </Button>
         </div>
       </div>
     </section>

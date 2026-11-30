@@ -36,18 +36,18 @@ export function HeroSection({ lang, content }: HeroSectionProps) {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(7,22,37,0.92) 0%, rgba(8,24,48,0.64) 18%, rgba(8,24,48,0.65) 55%, rgba(8,24,48,0.85) 100%)",
+              "linear-gradient(90deg, rgba(7,22,37,0.55) 0%, rgba(7,22,37,0.32) 45%, rgba(7,22,37,0) 75%), linear-gradient(180deg, rgba(7,22,37,0.92) 0%, rgba(8,24,48,0.64) 18%, rgba(8,24,48,0.65) 55%, rgba(8,24,48,0.85) 100%)",
           }}
         />
       </div>
 
       <div className="mx-auto flex min-h-[calc(100svh-5.25rem)] w-full max-w-6xl flex-col px-5 pt-8 pb-6 sm:px-6 sm:pt-16 sm:pb-7 md:min-h-[calc(100svh-6.75rem)] md:pt-20 md:pb-8">
         <div className="max-w-4xl">
-          <h1 className="motion-reveal mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-white text-balance">
+          <h1 className="motion-reveal mt-4 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.02] tracking-[-0.02em] [word-spacing:0.14em] text-white text-balance [text-shadow:0_2px_24px_rgba(4,14,28,0.35)]">
             {content.title}
           </h1>
 
-          <p className="motion-reveal mt-5 text-base md:text-xl text-white/82 max-w-3xl leading-relaxed text-pretty [animation-delay:120ms]">
+          <p className="motion-reveal mt-5 text-base md:text-xl font-medium text-white/95 max-w-3xl leading-relaxed text-pretty [animation-delay:120ms] [text-shadow:0_1px_2px_rgba(4,14,28,0.55),0_2px_18px_rgba(4,14,28,0.45)]">
             {content.description}
           </p>
 

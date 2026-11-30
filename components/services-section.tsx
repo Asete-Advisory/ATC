@@ -1,8 +1,15 @@
-import { Container, Search, Users, Globe2 } from "lucide-react";
+import {
+  Container,
+  Search,
+  Users,
+  Globe2,
+  Landmark,
+  Scale,
+} from "lucide-react";
 import Image from "next/image";
 import { copy, type Language } from "@/lib/i18n";
 
-const serviceIcons = [Container, Search, Users, Globe2];
+const serviceIcons = [Container, Search, Users, Globe2, Landmark, Scale];
 
 type ServicesSectionProps = {
   content: (typeof copy)[Language]["services"];
@@ -51,9 +58,9 @@ export function ServicesSection({ content }: ServicesSectionProps) {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-3">
           {content.items.map((item, index) => {
-            const Icon = serviceIcons[index];
+            const Icon = serviceIcons[index] ?? Globe2;
 
             return (
               <div

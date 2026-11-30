@@ -18,10 +18,10 @@ type CatalogContent = {
 
 export const productCatalog: Record<Language, CatalogContent> = {
   pt: {
-    eyebrow: "Catálogo",
-    title: "Produtos organizados para facilitar sua prospecção",
+    eyebrow: "Produtos já importados",
+    title: "Referências de operações que já realizamos",
     description:
-      "Explore categorias com produtos de referência para acelerar a seleção, validação e negociação internacional.",
+      "Não trabalhamos com catálogo fechado. Os produtos abaixo são referências de operações já realizadas e mostram nossa capacidade de atendimento — buscamos e desenvolvemos fornecedores para a necessidade da sua empresa.",
     backLabel: "Voltar para o site",
     categories: [
       {
@@ -86,10 +86,10 @@ export const productCatalog: Record<Language, CatalogContent> = {
     ],
   },
   en: {
-    eyebrow: "Catalog",
-    title: "Products organized to streamline your sourcing process",
+    eyebrow: "Previously imported products",
+    title: "References from operations we have already carried out",
     description:
-      "Browse curated categories with reference products to speed up selection, validation and international negotiation.",
+      "We do not work with a closed catalog. The products below are references from operations we have already carried out and show our service capacity — we source and develop suppliers for your company's specific needs.",
     backLabel: "Back to website",
     categories: [
       {
@@ -154,10 +154,10 @@ export const productCatalog: Record<Language, CatalogContent> = {
     ],
   },
   zh: {
-    eyebrow: "产品目录",
-    title: "按品类组织产品，便于快速筛选",
+    eyebrow: "已进口产品",
+    title: "我们已完成业务的产品参考",
     description:
-      "浏览精选分类与参考产品，加快选品、验证与国际采购谈判流程。",
+      "我们并非固定目录式经营。以下产品为已完成业务的参考，体现我们的服务能力——我们可根据贵公司的需求寻找并开发供应商。",
     backLabel: "返回网站",
     categories: [
       {

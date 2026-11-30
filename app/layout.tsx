@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
+import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { MotionObserver } from "@/components/motion-observer";
 import { SiteAnalytics } from "@/components/site-analytics";
 import "./globals.css";
+
+const fontSans = Plus_Jakarta_Sans({
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+  variable: "--font-site-sans",
+});
+
+const fontMono = Space_Grotesk({
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+  variable: "--font-site-mono",
+});
 
 export const metadata: Metadata = {
   title: "ATC China Brasil",
@@ -60,7 +73,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className="bg-background">
+    <html
+      lang="pt-BR"
+      className={`${fontSans.variable} ${fontMono.variable} bg-background`}
+    >
       <body className="font-sans antialiased">
         <MotionObserver />
         <SiteAnalytics />

@@ -5,9 +5,9 @@ import { SiteHeader } from "@/components/site-header";
 import { copy, getLanguage } from "@/lib/i18n";
 
 export const metadata: Metadata = {
-  title: "Catálogo de Produtos | ATC China Brasil",
+  title: "Produtos já importados | ATC China Brasil",
   description:
-    "Catálogo de produtos da ATC China Brasil com categorias e itens de referência para operações internacionais.",
+    "Produtos já importados pela ATC China Brasil, apresentados como referência das operações realizadas e da nossa capacidade de atendimento.",
 };
 
 type CatalogPageProps = {
